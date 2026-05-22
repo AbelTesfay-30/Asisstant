@@ -1,0 +1,15 @@
+{
+  "name": "linkedin-client-acquisition-assistant",
+  "private": true,
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:web": "npm --prefix apps/web run dev",
+    "build:web": "npm --prefix apps/web run build",
+    "start:web": "npm --prefix apps/web run start",
+    "dev:api": "uvicorn app.main:app --reload --app-dir apps/api",
+    "test:api": "pytest apps/api/tests"
+  }
+}
+
